@@ -1,0 +1,125 @@
+{
+  "longitude": 74.3118394,
+  "input_id": "3078cfc1-c726-45bd-be55-7e319c24cd2e",
+  "link": "https://www.google.com/maps/place/Pioneers+Law+Firm/data=!4m7!3m6!1s0x39191d003f01fd77:0x11c3a929f9901555!8m2!3d31.5689135!4d74.3118394!16s%2Fg%2F11myj2p6gc!19sChIJd_0BPwAdGTkRVRWQ-SmpwxE?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "1280052716849075541",
+  "title": "Pioneers Law Firm",
+  "categories": [
+    "Legal services"
+  ],
+  "category": "Legal services",
+  "address": "Pakistan Market, Jamal-ud-Din Afghani Road, Neela Gumbad Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "8 AM–5 PM"
+    ],
+    "Monday": [
+      "8 AM–5 PM"
+    ],
+    "Saturday": [
+      "8 AM–5 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "8 AM–5 PM"
+    ],
+    "Tuesday": [
+      "8 AM–5 PM"
+    ],
+    "Wednesday": [
+      "8 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 321 4455205",
+  "plus_code": "H896+HP Lahore, Pakistan",
+  "review_count": 2,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "latitude": 31.568913499999997,
+  "longtitude": 74.3118394,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191d003f01fd77:0x11c3a929f9901555",
+  "street_view_url": "",
+  "place_id": "ChIJd_0BPwAdGTkRVRWQ-SmpwxE",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "116946124987604235890",
+    "name": "Pioneers Law Firm (Owner)",
+    "link": "https://www.google.com/maps/contrib/116946124987604235890"
+  },
+  "complete_address": {
+    "borough": "Neela Gumbad",
+    "street": "Pakistan Market, Jamal-ud-Din Afghani Road",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Ali Hassan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKgyyFj7HETF71wDFqzySBdKAs6iGyebbwwMC1DIT3Yq36wVg=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Highly experienced and ethical lawyer. Provided practical advice and timely updates. Truly client-focused.Clear communication and honest advice. Made a stressful situation much easier.",
+      "Images": null,
+      "When": "11 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ReVZYRndSRUZ2VEU1dlJ6bFZNa2RpUW5sTGJtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117429278236633077395/reviews?hl=en-US",
+      "posted_at_unix_micros": 1767444841712856,
+      "updated_at_unix_micros": 1767444841712856,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Highly experienced and ethical lawyer. Provided practical advice and timely updates. Truly client-focused.Clear communication and honest advice. Made a stressful situation much easier.",
+      "text_translated": "",
+      "published_at": "2026-01-03T12:54:01.712856Z"
+    },
+    {
+      "Name": "Ayesha Asif",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJY7yF_otayRcSKyxO6BC5HFkkHxq9fxLA_i4qHcLQtHhCHLg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Highly experienced and is hardworking lawyer, fulfill his responsibilities with loyalty without any greed and is completely follow the rules and regulations.",
+      "Images": null,
+      "When": "Edited 10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aNmFqTTFjR1V0UlhReVl6Vk5ORFJhVkVWeWJIYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101862303128577810357/reviews?hl=en-US",
+      "posted_at_unix_micros": 1767501808833758,
+      "updated_at_unix_micros": 1767874714179136,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Highly experienced and is hardworking lawyer, fulfill his responsibilities with loyalty without any greed and is completely follow the rules and regulations.",
+      "text_translated": "",
+      "published_at": "2026-01-04T04:43:28.833758Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
